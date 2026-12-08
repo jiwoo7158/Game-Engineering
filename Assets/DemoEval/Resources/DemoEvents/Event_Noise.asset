@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7f761d620642ca9489d20125103281d6, type: 3}
+  m_Name: Event_Noise
+  m_EditorClassIdentifier: Assembly-CSharp::GameEngineering.DemoEval.NoiseDemoEvent
+  displayName: "\uC18C\uC74C (\uACBD\uC801)"
+  groundTruth: "\uB204\uAD70\uAC00 \uC9E7\uACE0 \uD070 \uACBD\uC801 \uC18C\uB9AC\uB97C
+    \uC6B8\uB838\uB2E4."
+  order: 2
+  settleSeconds: 0.5
+  maxWaitSeconds: 5
+  noiseClip: {fileID: 0}
+  profile: {fileID: 0}
+  volume: 0
+  height: 1.3

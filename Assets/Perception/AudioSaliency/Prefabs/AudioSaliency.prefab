@@ -1,0 +1,163 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1000100
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1000101}
+  - component: {fileID: 1000110}
+  - component: {fileID: 1000111}
+  m_Layer: 0
+  m_Name: AudioSaliency
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1000101
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1000100}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1000201}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1000110
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1000100}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 02ac0e8af8ae482d85985e1833deb3c6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GameEngineering.Perception.AudioSaliency.Integration.AudioSaliencyBootstrap
+  config: {fileID: 11400000, guid: 4f84bd5d2d918fe488adf18ef0204516, type: 2}
+  autoAttachListenersToNPCs: 1
+  defaultEarHeight: 1.6
+--- !u!114 &1000111
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1000100}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8e44ed5e449f4b25b47f78b615c8527a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GameEngineering.Perception.AudioSaliency.Integration.ImpactSoundAdapter
+  impactProfile: {fileID: 11400000, guid: 45593c7ac2b647f59de723f45810fe7b, type: 2}
+  fallbackFullVolumeSpeed: 10
+  fallbackQuietVolume: 0.15
+  fallbackMaxVolume: 0.8
+--- !u!1 &1000200
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1000201}
+  - component: {fileID: 1000210}
+  - component: {fileID: 1000211}
+  - component: {fileID: 1000212}
+  m_Layer: 0
+  m_Name: SoundSaliency_DebugMode
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 0
+--- !u!4 &1000201
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1000200}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1000101}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1000210
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1000200}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d36bfe8160e14e628b5e1331c388b408, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GameEngineering.Perception.AudioSaliency.Integration.SaliencyOverlay
+  visible: 1
+  toggleKey: 94
+  viewCamera: {fileID: 0}
+  historySize: 6
+  headOffset: 0.7
+  highlightSeconds: 2
+  showCrosshair: 1
+--- !u!114 &1000211
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1000200}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f7fcd7db992740909fb3cf7b1a74e1b4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GameEngineering.Perception.AudioSaliency.Integration.SaliencyCsvLogger
+  recordOnStart: 1
+  toggleKey: 102
+  folderName: Logs/SaliencyLogs
+--- !u!114 &1000212
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1000200}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 73f98b60005f49729359dc43a61e6870, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GameEngineering.Perception.AudioSaliency.Integration.SaliencyTestConsole
+  bindings:
+  - key: 46
+    profile: {fileID: 11400000, guid: 45593c7ac2b647f59de723f45810fe7b, type: 2}
+  - key: 47
+    profile: {fileID: 11400000, guid: 8b0274e1b8704ef1863d69f3f9af20b5, type: 2}
+  - key: 48
+    profile: {fileID: 11400000, guid: bafdc94f44c64886b35110924e835580, type: 2}
+  resetKey: 50
+  viewCamera: {fileID: 0}
+  maxRayDistance: 80
+  fallbackDistance: 10
+  raycastMask:
+    serializedVersion: 2
+    m_Bits: 4294967291
+  playAudio: 1
+  audioMaxDistance: 50

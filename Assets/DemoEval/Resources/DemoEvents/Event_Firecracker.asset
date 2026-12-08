@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2599cd235afdc794aba1d406eb58b0d0, type: 3}
+  m_Name: Event_Firecracker
+  m_EditorClassIdentifier: Assembly-CSharp::GameEngineering.DemoEval.FirecrackerDemoEvent
+  displayName: "\uD3ED\uC8FD"
+  groundTruth: "\uB204\uAD70\uAC00 \uB193\uC544 \uB454 \uD3ED\uC8FD\uC774 \uD130\uC838
+    '\uD391' \uD558\uB294 \uD3ED\uBC1C\uC74C\uACFC \uBD88\uAF43\uC774 \uB0AC\uB2E4."
+  order: 1
+  settleSeconds: 0.5
+  maxWaitSeconds: 5
+  explosionClip: {fileID: 0}
+  profile: {fileID: 0}
+  volume: 0
+  fuseSeconds: 0

@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7b4df3cd88724a32a677268df1aa4697, type: 3}
+  m_Name: Sound_BallImpact
+  m_EditorClassIdentifier: 
+  displayName: 공 충돌 (Ball)
+  promptDescription: 무언가 단단한 데 부딪히는 소리
+  levelSource: 0
+  rarity: 0.6
+  sourceLevelDb: 85
+  suddenness: 0.7
+  habituationRate: 0.5
+  habituationRecoverySeconds: 0
+  threat: 0.2
+  curiosity: 0.4
+  memoryImportance: 0.3
+  clips:
+  - {fileID: 8300000, guid: 913818928a35ebd458b28ecf50d89193, type: 3}
+  resourcesFolder: AudioSaliency/BallImpact
+  playbackVolume: 1

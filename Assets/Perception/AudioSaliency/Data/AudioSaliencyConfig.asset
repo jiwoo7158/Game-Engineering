@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5e23fff1524653f49bfd91c505c1b9ab, type: 3}
+  m_Name: AudioSaliencyConfig
+  m_EditorClassIdentifier: 
+  loudnessWeight: 0.45
+  unexpectednessWeight: 0.35
+  suddennessWeight: 0.2
+  calibrationDb: 100
+  loudnessRangeDb: 30
+  maskingMarginDb: 0
+  audibilityRampDb: 6
+  referenceDistance: 1
+  maxHearingDistance: 80
+  defaultAmbientDb: 50
+  habituationFloor: 0.2
+  habituationRecoverySeconds: 30
+  habituationRefractorySeconds: 1
+  attentionTau: 10
+  perceptionThreshold: 0.25
+  reactionThreshold: 0.5
+  recentHistoryPerNpc: 8

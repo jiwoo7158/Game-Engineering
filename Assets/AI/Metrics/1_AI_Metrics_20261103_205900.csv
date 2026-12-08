@@ -1,0 +1,8 @@
+﻿RowType,Memory,RelatedEntityId,Importance,Sentiment,Tags,RequestId,IsWarmup,Success,ResponseMs,PromptTokens,OutputTokens,TotalTokens,TotalCalls,MeasuredCalls,SuccessfulCalls,FailedCalls,AverageResponseMs,P95ResponseMs,AverageFPS,AverageFrameTimeMs,P95FrameTimeMs,AverageCPUPercent,AverageGPUPercent,AverageCPUFrameTimeMs,AverageGPUFrameTimeMs,Error
+Idle,,,,,,0,false,true,0,0,0,0,0,0,0,0,0,0,41.119,24.32,9.618,12.344,8.399,9.14,8246799396.742,
+Request,플레이어: 안녕? / Alex: 안녕! 네가 여기에 있다니 기쁘다. 뭐든 도와줄 수 있다면 말해줘!,player,0.45,0.5,플레이어 | 안녕 | alex | 네가 | 여기에 | 있다니 | 기쁘다 | 뭐든,1,true,true,11023.686,115,33,148,0,0,0,0,0,0,42.178,23.709,46.831,96.205,10.225,23.625,0.4,
+Request,플레이어: 반가워. 너 이름이 뭐야? / Alex: 안녕! 나 Alex야.,player,0.8,0.5,플레이어 | 반가워 | 이름이 | 뭐야 | alex | 안녕 | alex야,2,false,true,8253.689,123,13,136,0,0,0,0,0,0,42.902,23.309,56.257,93.998,10.411,23.192,0.428,
+Request,플레이어: 밥은 먹었어? 무슨 메뉴 먹었어? / Alex: 오늘은 카레를 먹었어! 진한 맛이었어.,player,0.45,0.5,플레이어 | 밥은 | 먹었어 | 무슨 | 메뉴 | alex | 오늘은 | 카레를,3,false,true,15851.953,184,26,210,0,0,0,0,0,0,46.943,21.302,35.915,94.522,12.464,21.213,0.431,
+Request,플레이어: 카레 맛있겠다. 다음 남은 시간에는 뭐할거야? / Alex: 다음은 쇼트트레일을 해볼 거야! 흥미로운 경로야.,player,0.45,0.5,플레이어 | 카레 | 맛있겠다 | 다음 | 남은 | 시간에는 | 뭐할거야 | alex,4,false,true,12303.134,231,32,263,0,0,0,0,0,0,43.361,23.062,50.138,97.298,10.107,22.764,0.387,
+Request,플레이어: 만나서 반가웠어. 잘가. / Alex: 안녕! 다시 만나서 반가웠어. 잘 가 care!,player,0.45,0.5,플레이어 | 만나서 | 반가웠어 | 잘가 | alex | 안녕 | 다시 | care,5,false,true,14280.424,180,21,201,0,0,0,0,0,0,47.147,21.21,38.487,95.124,12.299,21.167,0.427,
+Summary,,,,,,0,false,true,0,718,92,810,5,4,4,0,12672.3,15851.953,45.476,21.99,38.81,95.273,11.524,21.861,0.419,

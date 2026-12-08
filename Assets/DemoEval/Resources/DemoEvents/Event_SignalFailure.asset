@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 67e742065a3b49a2a39a5bce7181dfd4, type: 3}
+  m_Name: Event_SignalFailure
+  m_EditorClassIdentifier: Assembly-CSharp::GameEngineering.DemoEval.MapMemoryDemoEvent
+  displayName: 신호등 고장
+  groundTruth: 교차로의 신호등이 고장으로 꺼졌다.
+  order: 5
+  settleSeconds: 0.5
+  kind: 2
+  witnessRadius: 12

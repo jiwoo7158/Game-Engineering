@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 08afab38d3fbac24fafa114cb02fb715, type: 3}
+  m_Name: Event_BallDrop
+  m_EditorClassIdentifier: Assembly-CSharp::GameEngineering.DemoEval.BallDropDemoEvent
+  displayName: "\uACF5 \uB099\uD558"
+  groundTruth: "\uC5B4\uB5A4 \uC0AC\uB78C\uC774 \uB5A8\uC5B4\uB728\uB9B0 \uACF5\uC774
+    \uBC14\uB2E5\uC5D0 \uC138\uAC8C \uBD80\uB52A\uD600 '\uCFF5' \uD558\uB294 \uCDA9\uB3CC\uC74C\uC774
+    \uB0AC\uB2E4."
+  order: 0
+  settleSeconds: 0.5
+  ballPrefab: {fileID: 1603698750890436385, guid: f9cae01cf86bb894793853c050794c0a, type: 3}
+  dropHeight: 1.5
+  impactSpeed: 8
+  lifetime: 10
+  maxWaitForImpact: 4

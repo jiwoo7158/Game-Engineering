@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7b4df3cd88724a32a677268df1aa4697, type: 3}
+  m_Name: Sound_Everyday
+  m_EditorClassIdentifier: 
+  displayName: 일상 소음 (Everyday)
+  promptDescription: 발소리 같은 일상적인 생활 소음
+  levelSource: 0
+  rarity: 0.1
+  sourceLevelDb: 65
+  suddenness: 0.2
+  habituationRate: 0.6
+  habituationRecoverySeconds: 0
+  threat: 0.0
+  curiosity: 0.1
+  memoryImportance: 0.1
+  clips: []
+  resourcesFolder: AudioSaliency/Everyday
+  playbackVolume: 0.2
