@@ -6,6 +6,8 @@
 
 ![FinalScene의 마을과 NPC 배치를 위에서 본 화면](Assets/Docs/Images/A-1_cover_20261206_050646_404.png)
 
+![FinalScene의 3인칭 시점에서 NPC Alex와 대화하는 화면](Assets/Docs/Images/A-2_20261206_050646_815.png)
+
 | 처리 레벨 | NPC 동작 |
 | --- | --- |
 | 1 | 정해진 경로를 순찰하고 현재 감정에 맞는 애니메이션을 재생합니다. |
