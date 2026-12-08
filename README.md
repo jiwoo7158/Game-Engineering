@@ -1,4 +1,4 @@
-# Game Engineering · AI NPC
+# Game Engineering · AI LOD
 
 ## 프로젝트 소개
 
